@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyEnv
+.python-version
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Data and model outputs
+/datasets/
+/runs/
+*.zip
+*.tar.gz
+
+# Model weights (do not commit raw large weights unless using LFS)
+*.pt
+
+# OS files
+Thumbs.db
+.DS_Store
